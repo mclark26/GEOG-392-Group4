@@ -6,17 +6,29 @@ California has experienced a marked increase in wildfire frequency, size, and se
 Our  research question is: how did wildfire risk change in California from 2013 to 2023, with respect to changes in temperature, precipitation, and vegetation?
 
 To run our code you will need to import:
-  arcpy
-  csv
-  geopandas
-  glob
-  matplotlib
-  numpy
-  os
-  pandas
-  rasterio
-  re
-  sys
-  zipfile
+
+arcpy
+
+csv
+
+geopandas
+
+glob
+
+matplotlib
+
+numpy
+
+os
+
+pandas
+
+rasterio
+
+re
+
+sys
+
+zipfile
 
 Thank you!
